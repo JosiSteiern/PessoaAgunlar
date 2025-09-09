@@ -1,0 +1,44 @@
+<app-principal></app-principal>
+<div class="titulo">
+    <h3>Cadastro de Usuário</h3>
+</div>
+<form class="form">
+  <!-- 2 column grid layout with text inputs for the first and last names -->
+  <div class="row mb-4">
+    <div class="col">
+      <mdb-form-control>
+        <label mdbLabel class="form-label" for="form3Example1">Nome completo</label>
+        <input mdbInput type="text" id="form3Example1" class="form-control" [(ngModel)]="pessoa.nome" [ngModelOptions]="{standalone: true}"/>
+      </mdb-form-control>
+    </div>
+    <div class="col">
+      <mdb-form-control>
+        <label mdbLabel class="form-label" for="form3Example2">CPF</label>
+        <input mdbInput type="text" id="form3Example2" class="form-control" [(ngModel)]="pessoa.cpf" [ngModelOptions]="{standalone: true}"/>
+      </mdb-form-control>
+    </div>
+  </div>
+
+  <!-- Email input -->
+  <mdb-form-control class="mb-4">
+    <label mdbLabel class="form-label" for="form3Example3">Email</label>
+    <input mdbInput type="email" id="form3Example3" class="form-control" [(ngModel)]="pessoa.email" [ngModelOptions]="{standalone: true}"/>
+  </mdb-form-control>
+
+  <!-- Password input -->
+  <mdb-form-control class="mb-4">
+  <label mdbLabel class="form-label" for="form3Example4">Data de Nascimento</label>
+  <input
+    mdbInput
+    type="date"
+    id="form3Example4"
+    class="form-control"
+    [(ngModel)]="dataNascimentoStr"
+    [ngModelOptions]="{standalone: true}"
+  />
+</mdb-form-control>
+
+
+  <!-- Submit button -->
+  <button mdbRipple type="button" class="btn btn-block mb-4 btn-cadastro" (click)="save()">Cadastrar</button>
+</form>
